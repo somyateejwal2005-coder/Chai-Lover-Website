@@ -1,0 +1,295 @@
+/* RESET & GLOBAL */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#fdf6ee;
+    color:#3a2f1b;
+    transition:0.3s;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* NAVBAR */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#d4b996;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav ul li a{
+    font-weight:600;
+}
+
+.mode-toggle{
+    margin-left:20px;
+    cursor:pointer;
+}
+
+/* HERO SECTION (FIXED ❤️) */
+.hero{
+    position:relative;
+    height:500px;
+    overflow:hidden;
+    text-align:center;
+    color:#fff;
+}
+
+.hero-video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:brightness(0.5);
+    z-index:1;
+}
+
+.hero-content{
+    position:absolute;
+    top:45%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    z-index:2;
+    width:100%;
+    padding:0 20px;
+}
+
+.hero-content h1{
+    font-family:'Poppins', sans-serif;
+    font-size:52px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:25px;
+    opacity:0.95;
+}
+
+.btn{
+    padding:10px 25px;
+    background:#3a2f1b;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* ABOUT */
+.about{
+    padding:80px 20px;
+    text-align:center;
+    background:#f8eee7;
+}
+
+.about h2{
+    font-family:'Playfair Display', serif;
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.about p{
+    font-size:18px;
+    max-width:800px;
+    margin:auto;
+}
+
+/* GALLERY */
+.gallery{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.slideshow-container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.slides{
+    display:none;
+}
+
+.slides img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* MENU */
+.menu{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.filter button{
+    margin:5px;
+    padding:8px 15px;
+    border:none;
+    background:#3a2f1b;
+    color:#fff;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.chai-cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.card{
+    background:#f5e4d7;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.card button{
+    margin:5px;
+    padding:8px 12px;
+    border:none;
+    background:#3a2f1b;
+    color:#fff;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+    padding:80px 20px;
+    background:#f8eee7;
+    text-align:center;
+}
+
+.testimonial-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.testimonial{
+    background:#d4b996;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+}
+
+/* CONTACT */
+.contact{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:500px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #3a2f1b;
+}
+
+.contact button{
+    padding:10px;
+    background:#3a2f1b;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    padding:20px;
+    text-align:center;
+    background:#d4b996;
+}
+
+/* QUOTE POPUP */
+.quote-popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    background:#3a2f1b;
+    color:#fff;
+    padding:20px;
+    border-radius:10px;
+    display:none;
+    z-index:9999;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .hero-content h1{
+        font-size:36px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .chai-cards,
+    .testimonial-container{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+/* SLIDESHOW FADE */
+.fade{
+    animation:fade 1s;
+}
+
+@keyframes fade{
+    from{opacity:0.4}
+    to{opacity:1}
+}

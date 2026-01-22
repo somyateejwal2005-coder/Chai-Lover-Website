@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chai Lovers ☕❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">Chai Lovers ☕</div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#menu">Chai Menu</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mode-toggle" onclick="toggleMode()">🌙</div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <video autoplay loop muted class="hero-video">
+        <source src="images/video/chai.mp4" type="video/mp4">
+    </video>
+    <div class="hero-content">
+        <h1>Welcome to Chai Lovers ☕</h1>
+        <p>Discover your perfect chai for every mood</p>
+        <a href="#menu" class="btn">Explore Chai</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Chai Lovers</h2>
+    <p>We celebrate the magic of chai! From morning masala to rainy ginger chai, find your cozy cup here. 🍂☕</p>
+</section>
+
+<!-- GALLERY / SLIDESHOW -->
+<section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+    <div class="slideshow-container">
+        <div class="slides fade">
+            <img src="images/chai1.jpg" alt="Chai 1">
+        </div>
+        <div class="slides fade">
+            <img src="images/chai2.jpg" alt="Chai 2">
+        </div>
+        <div class="slides fade">
+            <img src="images/chai3.jpg" alt="Chai 3">
+        </div>
+        <div class="slides fade">
+            <img src="images/chai4.jpg" alt="Chai 4">
+        </div>
+        <div class="slides fade">
+            <img src="images/chai5.jpg" alt="Chai 5">
+        </div>
+        <div class="slides fade">
+            <img src="images/chai6.jpg" alt="Chai 6">
+        </div>
+    </div>
+</section>
+
+<!-- CHAI MENU -->
+<section id="menu" class="menu">
+    <h2>Chai Menu</h2>
+    <div class="filter">
+        <button onclick="filterMood('all')">All</button>
+        <button onclick="filterMood('morning')">Morning</button>
+        <button onclick="filterMood('rainy')">Rainy</button>
+        <button onclick="filterMood('night')">Night</button>
+    </div>
+    <div class="chai-cards">
+        <!-- Cards same as your previous code -->
+        <div class="card morning">
+            <img src="images/chai1.jpg" alt="Masala Chai">
+            <h3>Masala Chai</h3>
+            <p>Aromatic spices to kickstart your morning</p>
+            <button onclick="addToCart('Masala Chai')">Add to Cart</button>
+            <button onclick="showQuote('Masala chai warms the soul ☕')">Quote</button>
+        </div>
+        <div class="card rainy">
+            <img src="images/chai2.jpg" alt="Ginger Chai">
+            <h3>Ginger Chai</h3>
+            <p>Perfect for rainy cozy evenings</p>
+            <button onclick="addToCart('Ginger Chai')">Add to Cart</button>
+            <button onclick="showQuote('Rainy days + ginger chai = ❤️')">Quote</button>
+        </div>
+        <div class="card night">
+            <img src="images/chai3.jpg" alt="Elaichi Chai">
+            <h3>Elaichi Chai</h3>
+            <p>Nighttime delight with cardamom aroma</p>
+            <button onclick="addToCart('Elaichi Chai')">Add to Cart</button>
+            <button onclick="showQuote('Elaichi chai is serenity in a cup 🌙')">Quote</button>
+        </div>
+        <div class="card morning">
+            <img src="images/chai4.jpg" alt="Lemon Chai">
+            <h3>Lemon Chai</h3>
+            <p>Fresh and zesty mornings</p>
+            <button onclick="addToCart('Lemon Chai')">Add to Cart</button>
+            <button onclick="showQuote('Zesty lemon chai to start your day 🍋')">Quote</button>
+        </div>
+        <div class="card rainy">
+            <img src="images/chai5.jpg" alt="Tulsi Chai">
+            <h3>Tulsi Chai</h3>
+            <p>Immune boosting cozy sip</p>
+            <button onclick="addToCart('Tulsi Chai')">Add to Cart</button>
+            <button onclick="showQuote('Tulsi chai heals more than the body 🌿')">Quote</button>
+        </div>
+        <div class="card night">
+            <img src="images/chai6.jpg" alt="Chocolate Chai">
+            <h3>Chocolate Chai</h3>
+            <p>Nighttime indulgence for sweet souls</p>
+            <button onclick="addToCart('Chocolate Chai')">Add to Cart</button>
+            <button onclick="showQuote('Chocolate chai = night happiness 🍫')">Quote</button>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testimonials">
+    <h2>What Our Chai Lovers Say</h2>
+    <div class="testimonial-container">
+        <div class="testimonial">
+            <p>"Best chai experience ever! Cozy vibes ☕❤️"</p>
+            <span>- Rhea</span>
+        </div>
+        <div class="testimonial">
+            <p>"I can’t start my morning without Masala Chai 🥰"</p>
+            <span>- Arjun</span>
+        </div>
+        <div class="testimonial">
+            <p>"Rainy days + Ginger Chai = Happiness 🌧️"</p>
+            <span>- Priya</span>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Chai Lovers. All Rights Reserved.</p>
+</footer>
+
+<!-- QUOTE POPUP -->
+<div id="quotePopup" class="quote-popup">
+    <span id="quoteText"></span>
+    <button onclick="closeQuote()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
